@@ -1,0 +1,28 @@
+{
+    "users": [{
+            "id": "4bab",
+            "firstName": "Astha",
+            "lastName": "Ved",
+            "phone": "9755223611",
+            "email": "vedastha@gmail.com",
+            "address": "Mandsaur"
+        },
+        {
+            "id": "f5af",
+            "firstName": "Astha",
+            "lastName": "Ved",
+            "phone": "9755223611",
+            "email": "vedastha@gmail.com",
+            "address": "Vijay Nagar",
+            "dob": "2026-02-10"
+        },
+        {
+            "id": "589a",
+            "firstName": "Astha",
+            "lastName": "Ved",
+            "phone": "9755223611",
+            "email": "vedastha@gmail.com",
+            "address": ""
+        }
+    ]
+}
